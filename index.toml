@@ -12,7 +12,7 @@ metafile = true
 
 [[files]]
 file = "mods/glitz.jar"
-hash = "ecf3a0fe1accdc77b2075bd13708e7ddd76e3c125d8e67035bac079e7204651f"
+hash = "1a551473c96a2460281b53818ae259ca65fa9efd0c226087380268f30a8b5d64"
 
 [[files]]
 file = "mods/iris.pw.toml"
